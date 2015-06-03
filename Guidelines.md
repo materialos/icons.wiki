@@ -19,11 +19,11 @@
 
 **Maximum Area:** `176x176`
 
-**Raised Objects:** *Need:* Long shadows, tints, shades, and drop shadows *(See Raised Objects)*
+**Raised Objects:** *Need:* Long shadows, tints, shades, and drop shadows [*(See Raised Objects)*](raised-objects)
 
-**Finish:** *Need:* On very top layer, special radial gradient, fills the icon's silhouette *(See Finish)*
+**Finish:** *Need:* On very top layer, special radial gradient, fills the icon's silhouette [*(See Finish)*](finish)
 
-**Whole Icon:** *Need:* Tint, shade, drop shadow, raised object shadows clipped off if applicable *(See Whole Icon)*
+**Whole Icon:** *Need:* Tint, shade, drop shadow, raised object shadows clipped off if applicable [*(See Whole Icon)*](whole-icon)
 
 ## Colors:
 * Material Design Palette colors as much as possible. (some greens and special colors don't apply)
@@ -75,7 +75,7 @@ Metrics:
 * Colors: `Shade color`
 
 * Clip off the shadows if they extend past the icon's perimeter
-* Use long and drop shadow *(See Long Shadow)*
+* Use long and drop shadow [*(See Long Shadow)*](long-shadow)
 
 ## Finish: Radial gradient overlay on the top layer of the icon
 **Gradient:**
