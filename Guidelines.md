@@ -42,6 +42,7 @@
 * Gradient Slider Midpoint: `Position 50%`
 * End Node: `5% Opacity` *Color:* `Shade Color`
 * Angle: `-45 degrees`
+
 **Shape:** Created by using a `Blend` *from* a copy of the object at its original location *to* a copy of the object transformed -45 degrees with the outside anchors completely off the artboard
 * Blend: Use `Specified Steps` and pick a higher number for higher accuracy (for curvature)
   * More than 50 but less than 500 steps
