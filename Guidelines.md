@@ -91,7 +91,8 @@ Removed, but acceptable:
 * Radial Circle: Covers the entire icon perimeter (not including drop shadows)
 * Starting Point: Moved over at far as it can go towards the -45 indicator handle
 
-## Whole Icon: Shouldn't extend past the `8px margin` on all for side of the icon for a max area of `176x176` pixels
+## Whole Icon:
+Shouldn't extend past the `8px margin` on all for side of the icon for a max area of `176x176` pixels
 **Drop Shadow:** Add two fills to the appearance of the icon layer or group
 * Stroke Color: No stroke
 * Fill Color: `White`
