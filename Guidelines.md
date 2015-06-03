@@ -93,6 +93,7 @@ Removed, but acceptable:
 
 ## Whole Icon:
 Shouldn't extend past the `8px margin` on all for side of the icon for a max area of `176x176` pixels
+
 **Drop Shadow:** Add two fills to the appearance of the icon layer or group
 * Stroke Color: No stroke
 * Fill Color: `White`
