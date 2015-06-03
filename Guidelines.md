@@ -19,11 +19,11 @@
 
 **Maximum Area:** `176x176`
 
-**Raised Objects:** *Need:* Long shadows, tints, shades, and drop shadows [*(See Raised Objects)*](raised-objects)
+**Raised Objects:** *Need:* Long shadows, tints, shades, and drop shadows [*(See Raised Objects)*](#raised-objects)
 
-**Finish:** *Need:* On very top layer, special radial gradient, fills the icon's silhouette [*(See Finish)*](finish)
+**Finish:** *Need:* On very top layer, special radial gradient, fills the icon's silhouette [*(See Finish)*](#finish)
 
-**Whole Icon:** *Need:* Tint, shade, drop shadow, raised object shadows clipped off if applicable [*(See Whole Icon)*](whole-icon)
+**Whole Icon:** *Need:* Tint, shade, drop shadow, raised object shadows clipped off if applicable [*(See Whole Icon)*](#whole-icon)
 
 ## Colors:
 * Material Design Palette colors as much as possible. (some greens and special colors don't apply)
@@ -43,7 +43,7 @@
 * End Node: `5% Opacity` *Color:* `Shade Color`
 * Angle: `-45 degrees`
 
-**Shape:** Created by using a `Blend` *from* a copy of the object at its original location *to* a copy of the object transformed -45 degrees with the outside anchors completely off the artboard
+**Shape:** Created by using a `Blend` *from* a copy of the object at its original location *to* a copy of the object transformed -45 degrees with the outside anchors completely off the artboard (canvas)
 * Blend: Use `Specified Steps` and pick a higher number for higher accuracy (for curvature)
   * More than 50 but less than 500 steps
   * `Pathfinder` > `Crop` using a copy of to the object(s) it's on
@@ -75,7 +75,7 @@ Metrics:
 * Colors: `Shade color`
 
 * Clip off the shadows if they extend past the icon's perimeter
-* Use long and drop shadow [*(See Long Shadow)*](long-shadow)
+* Use long and drop shadow [*(See Long Shadow)*](#long-shadow)
 
 ## Finish: Radial gradient overlay on the top layer of the icon
 **Gradient:**
