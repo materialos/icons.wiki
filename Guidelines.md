@@ -70,7 +70,7 @@
 Metrics:
 * Mode: `Normal`
 * `4px` offset for both X and Y (For the -45 degree lighting)
-* ~~ `0px` X and `4px` Y offset~~
+* ~~`0px` X and `4px` Y offset~~
 * `4px` blur
 * Colors: `Shade color`
 
