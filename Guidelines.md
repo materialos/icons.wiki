@@ -119,6 +119,7 @@ Shouldn't extend past the `8px margin` on all for side of the icon for a max are
 
 ## Read More:
 * See Google's Product Icon Specification: [Here](https://www.google.com/design/spec/style/icons.html#icons-product-icons)
+* Download our template: [Here](https://github.com/materialos/Icon-Submission/blob/master/Daniel%20Hickman/Template/product-icon-template.ai?raw=true)
 
 
 ***
