@@ -8,6 +8,7 @@
 
 **Export:** 48x48 SVG (double check SVGs created in Adobe Illustrator)
 
+**Pixel Perfection:** Please never use "Align Objects to Pixel Grid". It ruins absolutely everything. You should instead manually check that all dimensions and positions are all whole numbers.
 
 ***
 **Unedited from Android Guidelines Past this Point**
