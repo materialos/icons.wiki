@@ -11,6 +11,8 @@
 
 **Export:** PNG-24 with transparency (PNG 32)
 
+**Pixel Perfection:** Please never use "Align Objects to Pixel Grid". It ruins absolutely everything. You should instead manually check that all dimensions and positions are all whole numbers.
+
 ## Objects:
 **Keyline Shapes:**
 * Rectangles: `152x152` (Square), `176x128` (Landscape), `128x176` (Portrait)
