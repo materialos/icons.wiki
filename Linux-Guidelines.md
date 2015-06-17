@@ -86,14 +86,9 @@ Metrics:
 * Gradient Slider Midpoint: `Position 33%`
 * End Node: `0% Opacity` *Color:* `White`
 * Angle: `-45 degrees`
-* Radial Circle: Covers the entire icon, not artboard
-* Starting Point: Top left of icon, not artboard
 * Shouldn't create white outside of the icon 
-
-~~Removed, but acceptable:~~
-* ~~Radial Circle: Covers the entire icon perimeter (not including drop shadows)~~
-* ~~Starting Point: Moved over at far as it can go towards the -45 indicator handle~~
-(see [issue 10](https://github.com/materialos/Icons/issues/10))
+* Radial Circle: Covers the entire icon perimeter (not including drop shadows)
+* Starting Point: Moved over at far as it can go towards the -45 indicator handle
 
 ## Whole Icon:
 Shouldn't extend past the `8px margin` on all for side of the icon for a max area of `176x176` pixels
