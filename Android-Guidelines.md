@@ -83,8 +83,12 @@ Type Two:
 
 Metrics:
 * Mode: `Normal`
+
+Type One (-45 Degree):
 * `4px` offset for both X and Y (For the -45 degree lighting)
-* ~~`0px` X and `4px` Y offset~~
+
+Type Two (Top Down):
+* `0px` X and `4px` Y offset
 * `4px` blur
 * Colors: `Shade color`
 
@@ -145,5 +149,3 @@ Shouldn't extend past the `8px margin` on all for side of the icon for a max are
   * Grandchild item
 
 [Link](#)
-
-~~Material Design guideline that doesn't fit into our guidelines~~
