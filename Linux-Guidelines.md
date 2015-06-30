@@ -145,5 +145,3 @@ Shouldn't extend past the `2px margin` on all for side of the icon for a max are
   * Grandchild item
 
 [Link](#)
-
-~~Material Design guideline that doesn't fit into our guidelines~~
