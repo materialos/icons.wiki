@@ -79,8 +79,12 @@ Type Two:
 
 Metrics:
 * Mode: `Normal`
+
+Type One (-45 Degree):
 * `1px` offset for both X and Y (For the -45 degree lighting)
-* ~~`0px` X and `1px` Y offset~~
+
+Type Two (Top Down):
+* `0px` X and `1px` Y offset
 * `1px` blur
 * Colors: `Shade color`
 
