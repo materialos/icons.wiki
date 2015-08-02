@@ -11,7 +11,7 @@
 
 **Export:** PNG-24 with transparency (PNG 32)
 
-**Pixel Perfection:** Please never use "Align Objects to Pixel Grid". It ruins absolutely everything. You should instead manually check that all dimensions and positions are all whole numbers.
+**Pixel Perfection:** Please never use "Align Objects to Pixel Grid". It ruins long shadows and edges as well as positioning. You should instead manually check that all dimensions and positions are all whole numbers.
 
 ## Objects:
 **Keyline Shapes:**
@@ -27,7 +27,7 @@
 
 **Whole Icon:** *Need:* Tint, shade, drop shadow, raised object shadows clipped off if applicable [*(See Whole Icon)*](#whole-icon)
 
-## Crease (Suggestion):
+## Crease:
 * Composed of two lines that are each the width of the object and 1px tall
 * Darker line should be the top, where the top down light wouldn't have as much of a direct effect.
 * 5% opacity shade color for top, 5% white for bottom (Unless the object it too light). 
@@ -47,8 +47,13 @@
 * Type: `Linear`
 * Starting Node: `20% Opacity` *Color:* `Shade Color`
 * Gradient Slider Midpoint: `Position 50%`
-* End Node: `5% Opacity` *Color:* `Shade Color`
 * Angle: `-45 degrees`
+
+Type One:
+* End Node: `5% Opacity` *Color:* `Shade Color`
+
+Type Two:
+* End Node: `0% Opacity` *Color:* `Shade Color`
 
 **Shape:** Created by using a `Blend` *from* a copy of the object at its original location *to* a copy of the object transformed -45 degrees with the outside anchors completely off the artboard (canvas)
 * Blend: Use `Specified Steps` and pick a higher number for higher accuracy (for curvature)
@@ -95,22 +100,43 @@ Type Two (Top Down):
 * Clip off the shadows if they extend past the icon's perimeter
 * Use long and drop shadow [*(See Long Shadow)*](#long-shadow)
 
-## Finish: Radial gradient overlay on the top layer of the icon
+## Finish:
+Radial gradient overlay on the top layer of the icon
+
 **Gradient:**
-** Mode: `Radial`
+* Mode: `Radial`
 * Starting Node: `10% Opacity` *Color:* `White`
 * Gradient Slider Midpoint: `Position 33%` (Spec Material) **or**
 * Gradient Slider Midpoint: `Position 50%` (In Google's Icons)
 * End Node: `0% Opacity` *Color:* `White`
 * Angle: `-45 degrees`
-* Shouldn't create white outside of the icon 
+* Shouldn't create white outside of the icon
+
+Type One:
+* Radial Circle: Covers the entire icon perimeter (not including drop shadows), extends from top left corner of icon silhouette
+* Starting Point: Center of circle, top left corner of icon silhouette
+
+Type Two:
 * Radial Circle: Covers the entire icon perimeter (not including drop shadows)
 * Starting Point: Moved over at far as it can go towards the -45 indicator handle
 
 ## Whole Icon:
 Shouldn't extend past the `8px margin` on all for side of the icon for a max area of `176x176` pixels
 
-**Drop Shadow:** Add two fills to the appearance of the icon layer or group
+**Drop Shadow:** 
+
+Type One:
+
+Single shade added to icon layer or group
+* Shadow:
+  * Mode: `Normal`
+  * `0px` offset for X and a `4px` for Y
+  * `4px` blur
+  * Color: `black` (#000000, not #202020)
+
+Type Two:
+
+Add two fills to the appearance of the icon layer or group
 * Stroke Color: No stroke
 * Fill Color: `White`
 * Mode: `Multiply`
