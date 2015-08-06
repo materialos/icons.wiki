@@ -48,3 +48,26 @@ One version is included in the Illustrator file for scaling.
 **Illustrator .AI:** [Here](https://github.com/materialos/Icons/blob/master/Corbin%20Crutchley%20(crutchcorn)/Vector/settings.ai?raw=true)
 
 ***
+## Cheese
+![Showcase](https://raw.githubusercontent.com/materialos/Icons/bd6f9adbcfb8176ee9fc78e0a4d736dc3af3f7b5/Daniel%20Hickman/MaterialUp/Raster/cheese.png)
+
+#### Stats:
+
+Date Submitted: 8/6/2015
+
+Date Showcased: N/A
+
+Submission Number: 3
+
+By: [Daniel Hickman](https://plus.google.com/u/0/+DanielHickman)
+
+#### Notes:
+
+More versions are available by Vukasin Andelkovic and Daniel Hickman [Here](https://github.com/materialos/Icons/commit/bd6f9adbcfb8176ee9fc78e0a4d736dc3af3f7b5)
+#### Downloads:
+
+**192 x 192 PNG:** [Here](https://github.com/materialos/Icons/blob/bd6f9adbcfb8176ee9fc78e0a4d736dc3af3f7b5/Daniel%20Hickman/Raster/cheese.png)
+
+**Illustrator .AI:** [Here](https://github.com/materialos/Icons/blob/bd6f9adbcfb8176ee9fc78e0a4d736dc3af3f7b5/Daniel%20Hickman/MaterialUp/Vector/cheese.ai?raw=true)
+
+***
