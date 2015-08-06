@@ -49,7 +49,7 @@ One version is included in the Illustrator file for scaling.
 
 ***
 ## Cheese
-![Showcase](https://raw.githubusercontent.com/materialos/Icons/bd6f9adbcfb8176ee9fc78e0a4d736dc3af3f7b5/Daniel%20Hickman/MaterialUp/Raster/cheese.png)
+![Showcase](https://raw.githubusercontent.com/materialos/Icons/007e54ccfe999541c12f707fa4fe36a90b5553df/Daniel%20Hickman/MaterialUp/Raster/cheese.png)
 
 #### Stats:
 
@@ -63,11 +63,11 @@ By: [Daniel Hickman](https://plus.google.com/u/0/+DanielHickman)
 
 #### Notes:
 
-More versions are available by Vukasin Andelkovic and Daniel Hickman [Here](https://github.com/materialos/Icons/commit/bd6f9adbcfb8176ee9fc78e0a4d736dc3af3f7b5)
+More versions are available by Vukasin Andelkovic and Daniel Hickman [Here](https://github.com/materialos/Icons/commit/bd6f9adbcfb8176ee9fc78e0a4d736dc3af3f7b5) and with Roboto [Here](https://github.com/materialos/Icons/commit/007e54ccfe999541c12f707fa4fe36a90b5553df)
 #### Downloads:
 
 **192 x 192 PNG:** [Here](https://github.com/materialos/Icons/blob/bd6f9adbcfb8176ee9fc78e0a4d736dc3af3f7b5/Daniel%20Hickman/Raster/cheese.png)
 
-**Illustrator .AI:** [Here](https://github.com/materialos/Icons/blob/bd6f9adbcfb8176ee9fc78e0a4d736dc3af3f7b5/Daniel%20Hickman/MaterialUp/Vector/cheese.ai?raw=true)
+**Illustrator .AI:** [Here](https://github.com/materialos/Icons/blob/007e54ccfe999541c12f707fa4fe36a90b5553df/Daniel%20Hickman/MaterialUp/Vector/cheese.ai?raw=true)
 
 ***
