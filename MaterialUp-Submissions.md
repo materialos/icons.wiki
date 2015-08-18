@@ -5,7 +5,7 @@
 
 Date Submitted: 7/17/2015
 
-Date Showcased: N/A
+Date Showcased: 8/18/2015
 
 Submission Number: 1
 
