@@ -1,8 +1,8 @@
 ### Current Icon Count (Unedited):
-**300** [at the time of this commit](https://github.com/materialos/Icons/commit/4fb0ed1739dcf69eb0df21392f6c6091408b63e0)
+**1206** [at the time of this commit](https://github.com/materialos/Icons/commit/9ede0bed569bad59e8cf093e29fee8efc74116b2)
 
 ### Current Contributor Count:
-**18** [at the time of this commit](https://github.com/materialos/Icons/commit/4fb0ed1739dcf69eb0df21392f6c6091408b63e0)
+**43** [at the time of this commit](https://github.com/materialos/Icons/commit/9ede0bed569bad59e8cf093e29fee8efc74116b2)
 
 ### Current Commit Count:
-**203** [at the time of this commit](https://github.com/materialos/Icons/commit/4fb0ed1739dcf69eb0df21392f6c6091408b63e0)
+**512** [at the time of this commit](https://github.com/materialos/Icons/commit/9ede0bed569bad59e8cf093e29fee8efc74116b2)
