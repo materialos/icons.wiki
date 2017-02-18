@@ -14,11 +14,11 @@ You can help us out by *contributing*!
 #### Icons and Glyphs:
 **Via GitHub:**
 * Create icons using your creative skills in a vector program
-* Export the appropriate vector and raster files
+* Export the appropriate vector files
 * [Login or signup for GitHub](https://github.com/join), the free plan works just fine
-* [Create a fork](https://help.github.com/articles/fork-a-repo/) of [this GitHub repo](https://github.com/Material-Design-Iconography/Icon-Submission)
+* [Create a fork](https://help.github.com/articles/fork-a-repo/) of [this GitHub repo](https://github.com/materialos/Icons)
 * Use a Git client (GitHub Desktop: [Windows](https://windows.github.com/) or [Mac](https://mac.github.com/)) to [clone](https://help.github.com/articles/working-with-repositories/#cloning) your fork.
-* Add your vector files to `Your Name/Vector` and raster files to `Your Name/Raster`
+* Add your vector files to the folder
 * [Commit](https://help.github.com/articles/making-changes/#commit-your-change-locally) your changes in the Git client and [sync them to your fork](https://help.github.com/articles/making-changes/#sync-your-changes-with-github)
 * [Create a Pull Request](https://help.github.com/articles/using-pull-requests/#initiating-the-pull-request) on [this GitHub repo](https://github.com/Material-Design-Iconography/Icon-Submission)
 
