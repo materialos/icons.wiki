@@ -142,11 +142,13 @@ Add two fills to the appearance of the icon layer or group
 * Mode: `Multiply`
 * Top Shadow:
   * Mode: `Multiply`
+  * Opacity: `12%`
   * `0px` offset for both X and Y
   * `2px` blur
   * Color: `black` (#000000, not #202020)
 * Bottom Shadow:
   * Mode: `Multiply`
+  * Opacity `24%`
   * `0px` offset for X and a `4px` for Y
   * `2px` blur
   * Color: `black` (#000000, not #202020)
