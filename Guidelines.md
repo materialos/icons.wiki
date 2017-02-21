@@ -130,6 +130,7 @@ Shouldn't extend past the `8px margin` on all for side of the icon for a max are
 Single shade added to icon layer or group
 * Shadow:
   * Mode: `Normal`
+  * Opacity `20%`
   * `0px` offset for X and a `4px` for Y
   * `4px` blur
   * Color: `black` (#000000, not #202020)
