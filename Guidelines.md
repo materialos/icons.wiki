@@ -106,6 +106,8 @@ Sometimes it's easier and more accuate to use a rotated rectangle or pair of lin
 # Finish
 ![](https://github.com/danielhickman/MaterialDesign/raw/master/Icon%20Object%20Examples/finish.png)
 ![](https://github.com/danielhickman/MaterialDesign/raw/master/Icon%20Object%20Examples/finish-ai.png)
+![](https://github.com/danielhickman/MaterialDesign/raw/master/Icon%20Object%20Examples/finish-2.png)
+![](https://github.com/danielhickman/MaterialDesign/raw/master/Icon%20Object%20Examples/finish-ai-2.png)
 
 Radial gradient overlay on the top layer of the icon
 
@@ -117,8 +119,8 @@ Radial gradient overlay on the top layer of the icon
 * End Node: `0% Opacity` *Color:* `White`
 * Angle: `-45 degrees`
 * Shouldn't create white outside of the icon
-* Radial Circle: Covers the entire icon perimeter (not including drop shadows), extends from top left corner of icon silhouette
-* Starting Point: Center of gradient circle, top left corner of icon silhouette
+* Radial Circle: Covers the entire icon perimeter (not including drop shadows), extends from top-left corner of icon silhouette or the intersections of the farthest point in each direction
+* Starting Point: Center of gradient circle, top-left corner of icon silhouette or the intersections of the farthest point in each direction
 
 # Whole Icon
 Shouldn't extend past the `8px margin` on all for side of the icon for a max area of `176x176` pixels
@@ -126,14 +128,6 @@ Shouldn't extend past the `8px margin` on all for side of the icon for a max are
 ## Drop Shadow
 
 ### Vanilla
-
-Single shade added to icon layer or group
-* Shadow:
-  * Mode: `Normal`
-  * Opacity `20%`
-  * `0px` offset for X and a `4px` for Y
-  * `4px` blur
-  * Color: `black` (#000000, not #202020)
 
 ### KMZ Style
 
@@ -152,6 +146,14 @@ Add two fills to the appearance of the icon layer or group
   * Opacity `24%`
   * `0px` offset for X and a `4px` for Y
   * `2px` blur
+  * Color: `black` (#000000, not #202020)
+
+Single shade added to icon layer or group
+* Shadow:
+  * Mode: `Normal`
+  * Opacity `20%`
+  * `0px` offset for X and a `4px` for Y
+  * `4px` blur
   * Color: `black` (#000000, not #202020)
 
 * Make sure the objects making the outside perimeter of the icon have a tint and shade that are on the object
