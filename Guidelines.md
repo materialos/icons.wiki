@@ -165,8 +165,8 @@ Single shade added to icon layer or group
 * Don't and too many spot colors that won't scale well for lower densities.
 
 # Read More
-* Actions, Graphic Styles, and more for Adobe Illustrator: [Here](https://github.com/danielhickman/MaterialDesign)
-* See Google's Product Icon Specification: [Here](https://www.google.com/design/spec/style/icons.html#icons-product-icons)
+* [Actions, Graphic Styles, and more for Adobe Illustrator](https://github.com/danielhickman/MaterialDesign)
+* [Google's Product Icon Specification](https://www.google.com/design/spec/style/icons.html#icons-product-icons)
 
 
 ***
